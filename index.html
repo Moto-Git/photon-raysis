@@ -16,22 +16,15 @@
             <nav class="nav">
                 <ul>
                     <li><a href="#">ホーム</a></li>
-                    <li><a href="#">サービス</a></li>
-                    <li><a href="#">実績</a></li>
-                    <li><a href="#">お問い合わせ</a></li>
+                    <li><a href="#services">サービス</a></li>
+                    <li><a href="#works">実績</a></li>
+                    <li><a href="#contact">お問い合わせ</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <!-- ヒーローセクション -->
-    <!-- <section class="hero">
-        <div class="hero-content">
-            <h2>美しく、モダンなWebデザイン</h2>
-            <p>Photon Raysis はシンプルで洗練されたサイト制作を提供します。</p>
-            <a href="#" class="btn">詳しく見る</a>
-        </div>
-    </section> -->
     <section class="hero">
         <div class="slideshow">
             <div class="slide active" style="background-image: url('https://picsum.photos/id/237/1600/800')"></div>
@@ -41,31 +34,88 @@
         <div class="hero-content">
             <h2>Photon Raysis</h2>
             <p>未来を創るWeb制作</p>
-            <a href="#" class="btn">詳しく見る</a>
+            <a href="#services" class="btn">詳しく見る</a>
         </div>
     </section>
 
     <!-- サービスセクション -->
-    <section class="services">
+    <section id="services" class="services">
         <div class="container">
             <h2>サービス</h2>
             <div class="service-items">
-                <div class="service-item">デザイン</div>
-                <div class="service-item">開発</div>
-                <div class="service-item">SEO最適化</div>
+                <div class="service-item">
+                    <h3>デザイン</h3>
+                    <p>ブランドに合わせた洗練されたデザインを提供します。</p>
+                </div>
+                <div class="service-item">
+                    <h3>開発</h3>
+                    <p>最新の技術を活用し、使いやすいWebサイトを構築します。</p>
+                </div>
+                <div class="service-item">
+                    <h3>SEO最適化</h3>
+                    <p>検索上位表示を狙い、集客につながる施策を実施します。</p>
+                </div>
+                <div class="service-item">
+                    <h3>運用サポート</h3>
+                    <p>公開後の更新や改善を継続的に支援します。</p>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- 実績セクション -->
-    <section class="works">
+    <section id="works" class="works">
         <div class="container">
             <h2>実績</h2>
             <div class="work-items">
-                <div class="work-item">プロジェクト1</div>
-                <div class="work-item">プロジェクト2</div>
-                <div class="work-item">プロジェクト3</div>
+                <div class="work-item">
+                    <img src="https://picsum.photos/id/1011/400/250" alt="プロジェクト1">
+                    <h3>プロジェクト1</h3>
+                    <p>企業サイトのリニューアルを担当しました。</p>
+                </div>
+                <div class="work-item">
+                    <img src="https://picsum.photos/id/1015/400/250" alt="プロジェクト2">
+                    <h3>プロジェクト2</h3>
+                    <p>ECサイト構築とSEO対策を行いました。</p>
+                </div>
+                <div class="work-item">
+                    <img src="https://picsum.photos/id/1025/400/250" alt="プロジェクト3">
+                    <h3>プロジェクト3</h3>
+                    <p>新規ブランドのランディングページを制作しました。</p>
+                </div>
             </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせフォーム -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>お問い合わせ</h2>
+            <form action="submit_form.php" method="post" class="contact-form">
+                <div class="form-group">
+                    <label for="name">お名前</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">メールアドレス</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">メッセージ</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">送信</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Googleマップ -->
+    <section class="map">
+        <div class="container">
+            <h2>アクセス</h2>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.819137446672!2d139.7432441152584!3d35.65858468020071!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b857e3d8e21%3A0xb74a4b4a8f8b2f4c!2z5pel5pys44CB44CSMTAwLTAwNjEg5p2x5Lqs6YO95riv5Yy65paw5a6_77yR5LiB55uu77yS77yQ77yT4oiS77yR77yQ!5e0!3m2!1sja!2sjp!4v1618234857498!5m2!1sja!2sjp"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
         </div>
     </section>
 

@@ -1,0 +1,178 @@
+// ヒーロー
+// .hero {
+//     background: linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.6)),
+//         url('https://picsum.photos/1600/800?grayscale') center/cover;
+//     color: white;
+//     text-align: center;
+//     padding: 5rem 1rem;
+
+//     .hero-content {
+//         max-width: 700px;
+//         margin: auto;
+
+//         h2 {
+//             font-size: 2.5rem;
+//             margin-bottom: 1rem;
+//         }
+
+//         p {
+//             margin-bottom: 2rem;
+//             font-size: 1.2rem;
+//         }
+//     }
+// }
+/* ====================================
+//    ヒーローセクション（スライドショー）
+//    ヒーロースライドショー 
+   .hero {
+    position: relative;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    overflow: hidden;
+    
+    .slideshow {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        
+        .slide {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            
+            &.active {
+                opacity: 1;
+            }
+        }
+    }
+    
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        padding: 2rem;
+        
+        &::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.15);
+
+==================================== */
+/* ====================================
+// 半透明黒
+backdrop-filter: blur(2px);
+// 背景ブラー
+border-radius: 12px;
+
+// 境界線を自然にフェード 
+mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 70%, rgba(0, 0, 0, 0) 100%);
+-webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 70%, rgba(0, 0, 0, 0) 100%);
+
+z-index: -1;
+}
+
+h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+p {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.btn {
+    padding: 0.8rem 1.5rem;
+    background-color: #ff6600;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+}
+}
+
+
+
+
+// アニメーション
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+====================================*/ 
+
+
+
+/* ====================================
+   ヒーローセクション（スライドショー）
+==================================== */
+.hero {
+    position: relative;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+
+    .slideshow {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        background: rgba(0, 0, 0, 0.5);
+        padding: 30px;
+        border-radius: 12px;
+        backdrop-filter: blur(8px);
+    }
+}

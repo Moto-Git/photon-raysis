@@ -1,0 +1,38 @@
+/* ====================================
+   実績
+==================================== */
+.works {
+    background: #fff;
+    padding: 60px 20px;
+
+    .work-items {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+    }
+
+    .work-item {
+        background: $color-light;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        text-align: center;
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h3 {
+            margin: 15px 0 10px;
+            color: $color-secondary;
+        }
+
+        p {
+            padding: 0 15px 20px;
+            font-size: 0.9rem;
+            color: $color-dark;
+        }
+    }
+}

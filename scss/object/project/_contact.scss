@@ -1,0 +1,40 @@
+/* ====================================
+   お問い合わせフォーム
+==================================== */
+.contact {
+    background: $color-light;
+    padding: 60px 20px;
+
+    .contact-form {
+        max-width: 700px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+
+            label {
+                font-weight: bold;
+                margin-bottom: 8px;
+            }
+
+            input,
+            textarea {
+                padding: 10px;
+                border: 1px solid #ccc;
+                border-radius: 8px;
+                font-size: 1rem;
+
+                &:focus {
+                    outline: none;
+                    border-color: $color-primary;
+                    box-shadow: 0 0 5px rgba($color-primary, 0.5);
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,30 @@
+/* ====================================
+   フッター
+   
+   .footer {
+    background-color: #111;
+    color: #fff;
+    padding: 2rem 0;
+    text-align: center;
+    font-size: 0.9rem;
+    
+    a {
+        color: #ff6600;
+        text-decoration: none;
+        
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+==================================== */
+
+/* ====================================
+   フッター
+==================================== */
+.footer {
+    background: $color-secondary;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}

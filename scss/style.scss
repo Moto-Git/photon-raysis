@@ -1,9 +1,30 @@
-@import 'variables';
-@import 'mixins';
-@import 'base';
+// ==========================
+// style.scss (main entry)
+// ==========================
 
-@import 'header';
-@import 'hero';
-@import 'services';
-@import 'works';
-@import 'footer';
+// Foundation
+@import 'foundation/reset';
+@import 'foundation/variables';
+@import 'foundation/mixins';
+@import 'foundation/base';
+
+// Layout
+@import 'layout/header';
+@import 'layout/footer';
+@import 'layout/grid';
+
+// Object - Component
+@import 'object/component/button';
+@import 'object/component/card';
+@import 'object/component/form';
+
+// Object - Project (page sections)
+@import 'object/project/hero';
+@import 'object/project/services';
+@import 'object/project/works';
+@import 'object/project/contact';
+@import 'object/project/map';
+
+// Object - Utility
+@import 'object/utility/spacing';
+@import 'object/utility/text';
