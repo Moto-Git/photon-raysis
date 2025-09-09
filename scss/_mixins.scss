@@ -1,0 +1,15 @@
+// コンテナ中央寄せ
+@mixin container {
+    width: 90%;
+    max-width: $container-width;
+    margin: 0 auto;
+}
+
+// レスポンシブ（ブレークポイント）
+@mixin mq($size) {
+    @if $size==sp {
+        @media (max-width: 768px) {
+            @content;
+        }
+    }
+}
